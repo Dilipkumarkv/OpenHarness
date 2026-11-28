@@ -1,0 +1,6 @@
+{
+  "name": "AndroidHarness Fork Workbench",
+  "description": "Interactive governance workbench for FORK_MASTER_PLAN.md v3.0 — manage Phase 0–6 status, architecture decisions, preserve-by-default feature inventory, risk register, and coding agent handoffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
