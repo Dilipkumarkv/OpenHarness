@@ -1,8 +1,40 @@
+# Dependencies & build outputs
 node_modules/
 build/
 dist/
 coverage/
+server.js
+
+# OS & editor artifacts
 .DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# Logs
 *.log
+npm-debug.log*
+
+# Secrets & environment files (never commit credentials)
 .env*
 !.env.example
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.crt
+google-services.json
+
+# Android / Gradle build artifacts (when paired with fork checkout)
+.gradle/
+*.apk
+*.aab
+
+# Local model weights & large binary caches
+*.gguf
+*.onnx
+*.safetensors
+*.ckpt
