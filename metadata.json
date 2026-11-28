@@ -1,0 +1,5 @@
+{
+  "name": "AndroidHarness",
+  "description": "Mobile AI coding agent with live tool execution cards, real filesystem and shell tools, and an OpenAI-compatible model client.",
+  "requestFramePermissions": []
+}
